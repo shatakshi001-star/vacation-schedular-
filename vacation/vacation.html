@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vacation Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌴 Vacation Scheduler 🌊✨</h1>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <div class="date-section">
+      <label>Start Date:</label>
+      <input type="date" id="startDate">
+
+      <label>End Date:</label>
+      <input type="date" id="endDate">
+
+      <button id="saveDates">Save Vacation</button>
+    </div>
+
+    <div class="timer">
+      <h2 id="daysLeftText">Days Until Vacation: --</h2>
+      <h3 id="durationText">Vacation Duration: -- days</h3>
+    </div>
+    <div class="alarm-section">
+  <h2>Reminder Alarm ⏰</h2>
+  
+  <label>Reminder Time:</label>
+  <input type="datetime-local" id="alarmTime">
+
+  <button id="setAlarm">Set Reminder</button>
+
+  <p id="alarmStatus"></p>
+</div>
+<div class="container fade-in">
+
+
+    <div class="todo-section">
+      <h2>Vacation To-Do List</h2>
+      <input type="text" id="todoInput" placeholder="Add item...">
+      <button id="addTodo">Add</button>
+
+      <ul id="todoList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
